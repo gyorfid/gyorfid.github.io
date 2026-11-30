@@ -20,6 +20,9 @@ Links go to the publisher's page or an open-access version. If you can't access 
 
 ## Published
 
+### [A corpus of Academic Kazakh, and what we learned from it about co-headed verbs](https://doi.org/10.1515/flin-2025-2342424234234234)
+Sarseke, Gulnar and **Győrfi, Dávid** (2026). *Cogent Arts & Humanities*.
+
 ### [The functional diversity of the progressive auxiliary *žat* in Kazakh](https://doi.org/10.1515/flin-2025-0080)
 **Győrfi, Dávid** (2026). *Folia Linguistica*.
 
@@ -43,9 +46,6 @@ Turkish translation by Ecem Arlı (2026): [Harezmce: Çağatay Türkçesi Önces
 
 ### The Expansion of the Turkic Co-Headed Verb System
 **Győrfi, Dávid** and Oliver Bond. Under review, *Diachronica*.
-
-### A corpus of Academic Kazakh, and what we learned from it about co-headed verbs
-Sarseke, Gulnar and **Dávid Győrfi**. Under review, *Corpus Linguistics and Linguistic Theory*.
 
 ### Causatives in Kazakh
 **Győrfi, Dávid**. Submitted. Invited chapter in a volume edited by Aysun Kunduracı, to be published by Springer.
