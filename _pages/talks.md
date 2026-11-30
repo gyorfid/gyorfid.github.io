@@ -16,7 +16,7 @@ This text between the arrows is a note to you and does not appear on the website
 ## 2027
 
 ### Pattern resilience and loanword strata, but no ‘surfeit of the stimulus’ in Turkish (Submitted)
-*Conference talk* · ICHL 27, Reykjavík, Iceland · 26-30 July 2027  
+*Conference talk* · ICHL 28, Reykjavík, Iceland · 26-30 July 2027  
 Copot, Maria, **Dávid Győrfi**, Connor Caston Rouillier, Cerys Hughes, Erich Round
 
 ## 2026
