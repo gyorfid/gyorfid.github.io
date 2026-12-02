@@ -20,7 +20,7 @@ Links go to the publisher's page or an open-access version. If you can't access 
 
 ## Published
 
-### [A corpus of Academic Kazakh, and what we learned from it about co-headed verbs](https://doi.org/10.1515/flin-2025-2342424234234234)
+### [A corpus of Academic Kazakh, and what we learned from it about co-headed verbs](https://doi.org/10.1080/23311983.2026.2773848)
 Sarseke, Gulnar and **Dávid Győrfi** (2026). *Cogent Arts & Humanities*.
 
 ### [The functional diversity of the progressive auxiliary *žat* in Kazakh](https://doi.org/10.1515/flin-2025-0080)
